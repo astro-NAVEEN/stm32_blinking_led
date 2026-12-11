@@ -30,6 +30,7 @@ To interface a digital sensor with an STM32 microcontroller and automatically co
 
 
 ## Program
+~~~
 while (1)
 {
     // Read the sensor output
@@ -46,7 +47,7 @@ while (1)
 
     HAL_Delay(100);
 }
-
+~~~
 
 
 ## Result
